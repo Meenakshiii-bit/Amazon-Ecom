@@ -16,12 +16,13 @@ pipeline {
       
    }
    
-   stage('clone project') {
-      steps {
-           git branch:'master' , url:'https://github.com/Meenakshiii-bit/Amazon-Ecom.git'
-       }
+   stage('Clone Project') {
+            steps {
+                deleteDir()
+                bat 'git clone -b master https://github.com/Meenakshiii-bit/Amazon-Ecom.git .'
+     }
+      
    }
-
    stage('clean') {
       steps {
            sh 'mvn clean'
