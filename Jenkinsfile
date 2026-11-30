@@ -2,6 +2,10 @@ pipeline {
    agent {
         label 'windows-agentvm'
     }
+
+   options {
+        skipDefaultCheckout(true)
+    }
   stages {
 
    stage('Check Git') {
