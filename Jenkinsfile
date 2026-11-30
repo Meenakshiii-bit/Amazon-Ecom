@@ -3,6 +3,14 @@ pipeline {
         label 'windows-agentvm'
     }
   stages {
+
+   stage('Check Git') {
+    steps {
+        bat 'git --version'
+        bat 'where git'
+    }
+      
+   }
    
    stage('clone project') {
       steps {
