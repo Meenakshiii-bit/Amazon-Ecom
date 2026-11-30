@@ -1,5 +1,5 @@
 pipeline {
-  agent windows-agentvm
+  agent 'windows-agentvm'
 
   stages {
    
