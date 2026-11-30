@@ -1,6 +1,7 @@
 pipeline {
-  agent 'windows-agentvm'
-
+   agent {
+        label 'windows-agentvm'
+    }
   stages {
    
    stage('clone project') {
