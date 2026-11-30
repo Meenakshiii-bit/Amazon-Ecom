@@ -25,25 +25,25 @@ pipeline {
    }
    stage('clean') {
       steps {
-           sh 'mvn clean'
+           bat 'mvn clean'
        }
    }
 
    stage('compile') {
       steps {
-           sh 'mvn compile'
+           bat 'mvn compile'
        }
    }
 
    stage('test') {
       steps {
-           sh 'mvn test'
+           bat 'mvn test'
        }
    }
 
    stage('build') {
       steps {
-           sh 'mvn clean install'
+           bat 'mvn clean install'
        }
    }
    
